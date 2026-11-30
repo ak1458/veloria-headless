@@ -56,5 +56,10 @@
       "destination": "https://api.veloriavault.com/wp-admin",
       "permanent": false
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "master": false
+    }
+  }
 }
